@@ -1,0 +1,8 @@
+- project was developed with VS Code and Maven
+- folder demo was the root folder where the application starts running
+- PF.csv (payments file) was placed and read from the "demo" folder
+- invalid_payments.csv and database payments are placed at the root folder when created (here the "demo" folder)
+- API exchange key is hardcoded in ExchangeRateApi.java, at the private String APIAccessKey, you can get your own free key at https://exchangerate.host
+- you may view the "class and beans diagram.png" file included displaying the main connections between the java files
+- project starts with DemoApplication.java
+- pom.xml was also included showing the needed dependencies of the project
